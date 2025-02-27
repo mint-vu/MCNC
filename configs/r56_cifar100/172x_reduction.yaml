@@ -1,0 +1,6 @@
+arch: [1000, 1000]
+gen_in: 9
+gen_out: 1720
+use_tanh: False
+use_bias: False
+first_layer_initialization_alpha: 20.0
