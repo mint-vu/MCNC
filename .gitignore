@@ -1,3 +1,4 @@
 .DS_STORE
 __pycache__/*
 data/*
+pruning_baselines/__pycache__/*
