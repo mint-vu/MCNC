@@ -1,7 +1,13 @@
-Ensure `torch`, `tqdm`, and `timm` are installed. Then, you can compress using MCNC by executing the below command:
+# MCNC
 
-```
-python train_mcnc.py --gen-config <path to yaml file containing generator options> --model <vit_s|vit_ti|resnet18|resnet20|resnet56|mlp> --sched-type <step|plateau|cosine> --epochs <> --n-trials <> --lr <> --cuda <> --output-path <> --dataset <in100|cifar10|cifar100|mnist> --data-path <only applicable for imagenet-100> --batch-size <> [--mixup] [--mlp-hidden-dim <>] [--lora] [--lora-rank <>]
-```
+This is the official repo of [MCNC: Manifold Constrained Reparameterization for Neural Compression](https://openreview.net/pdf?id=VMV8gefvq8) (ICLR 2025).
 
-Note that MNIST only works with mlp selected as the architecture.  An example yaml file is provided that defines a generator that can perform 100x compression. 
+## Setup
+
+To run our code, simply install `torch`, `tqdm`, and `timm`.
+
+## Training
+
+We provide scripts for recreating results of all of our main experiments in the `scripts` folder. Additional details are provided in the [readme](scripts/README.md) under scripts. 
+
+To recreate pruning results on Vision Transformer achirectures, see the [readme](pruning_baselines/README.md) under pruning baselines.
